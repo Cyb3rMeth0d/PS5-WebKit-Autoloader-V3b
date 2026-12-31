@@ -2,7 +2,7 @@
   <img src="./assets/icon.svg" width="132" alt="Cyb3rmeth0d" />
 </p>
 
-<h1 align="center">PS5 WebKit Autoloader · V.2b</h1>
+<h1 align="center">PS5 WebKit Autoloader · V.3b</h1>
 
 <p align="center">
   <b>Instalador ELF By Cyb3rmeth0d</b><br>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-V.1b-51f5ff?style=flat-square">
+  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-V.3b-51f5ff?style=flat-square">
   <img alt="Plataforma" src="https://img.shields.io/badge/plataforma-PS5-168dff?style=flat-square">
   <img alt="Firmware" src="https://img.shields.io/badge/firmware-7.00--13.60-8a5bdf?style=flat-square">
   <img alt="Licencia" src="https://img.shields.io/badge/licencia-GPL--3.0-69ffd5?style=flat-square">
@@ -60,8 +60,8 @@ necesita PC, DNS externos ni conexión a Internet.
 
 | Dato | Valor |
 |---|---|
-| Archivo | `webkit-autoloader-installer_v1b.elf` |
-| Versión | `1b` |
+| Archivo | `webkit-autoloader-installer_v3b.elf` |
+| Versión | `3b` |
 | Autor | Cyb3rmeth0d |
 | Title ID | `CYBR00001` |
 | Nombre de la app | WebKit Autoloader V.1b By Cyb3rmeth0d |
